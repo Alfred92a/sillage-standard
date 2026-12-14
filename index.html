@@ -129,6 +129,8 @@
     h1, h2 { font-family: "Bodoni Moda", serif; font-weight: 500; letter-spacing: -.035em; }
     h1 { font-size: clamp(62px, 9vw, 116px); line-height: .86; margin-bottom: 28px; }
     .hero p { max-width: 480px; font-size: 19px; color: #dfd4ca; margin-bottom: 32px; }
+    .trust-strip { background: var(--ink); color: var(--paper); padding: 18px 0; }
+    .trust-strip p { margin: 0; text-align: center; font-size: clamp(13px, 1.6vw, 15px); font-weight: 600; letter-spacing: .04em; line-height: 1.6; }
     .button {
       appearance: none;
       display: inline-flex;
@@ -319,6 +321,8 @@
     .drop-copy { max-width:560px; }
     .drop-copy p { font-size:18px; color:var(--muted); }
     .drop-copy strong { color:var(--ink); }
+    .drop-copy .remedy-line { margin-top:24px; padding-top:20px; border-top:1px solid var(--line); color:var(--ink); font-weight:600; }
+    .drop-copy .owner-line { color:var(--ink); font-weight:600; }
     footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:13px; }
     footer .wrap { display:flex; justify-content:space-between; gap:20px; }
     @media (max-width: 760px) {
@@ -526,6 +530,12 @@
       </div>
     </section>
 
+    <div class="trust-strip">
+      <div class="wrap">
+        <p>100% authentic, inspected bottle by bottle · Brockton, MA — local delivery available · Secure checkout by Stripe · 5.0 on Google</p>
+      </div>
+    </div>
+
     <section class="statement" id="standard">
       <div class="wrap statement-grid">
         <p class="eyebrow">The Sillage Standard</p>
@@ -680,6 +690,7 @@
         </div>
         <div class="drop-copy">
           <p><strong>Every bottle on this shelf is 100% authentic</strong> — inspected before it lists and backed by us. No fakes, no refills, no diluted juice. If we wouldn't wear it ourselves, we don't sell it.</p>
+          <p class="remedy-line">If a bottle ever arrives not as described, contact us within 14 days and we will make it right — replacement or refund.</p>
         </div>
       </div>
     </section>
@@ -704,6 +715,7 @@
           <h2>Talk to a human.</h2>
         </div>
         <div class="drop-copy">
+          <p class="owner-line">I'm Stevenson — I run Sillage Standard myself from Brockton, Massachusetts. Call or text <a href="tel:+15086236401">(508) 623-6401</a> and you'll reach me, not a call center.</p>
           <p><strong>Sillage Standard</strong> is an independent fragrance reseller based in Massachusetts, USA. Online only.</p>
           <p>Questions about a fragrance or an order? Call or text <a href="tel:+15086236401">(508) 623-6401</a>.</p>
         </div>
